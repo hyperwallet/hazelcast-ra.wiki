@@ -1,1 +1,1 @@
-Welcome to the hazelcast-ra wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the hazelcast-ra wiki!
